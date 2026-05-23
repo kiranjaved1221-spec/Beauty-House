@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Chanteq Beauty House | Muslimah HeadSpa & Spa Shah Alam</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Experience premium Muslimah HeadSpa, scalp treatment, keratin hair care at Chanteq Beauty House in Shah Alam. 4.9★ from 1190+ reviews. Muslimah-friendly spa.">
+  <meta name="keywords" content="Muslimah HeadSpa Shah Alam, Scalp Treatment, Keratin Treatment, Head Massage, Muslimah Spa, Beauty Salon Muslimah">
+  <meta name="author" content="Chanteq Beauty House">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Chanteq Beauty House | Luxury Muslimah HeadSpa & Spa Shah Alam">
+  <meta property="og:description" content="Premium Muslimah-friendly head spa, scalp treatments & beauty therapy. 4.9★ rating. Book now!">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://placehold.co/1200x630/1f4d3d/f4ede4?text=Chanteq+Beauty">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chanteq Beauty House | Muslimah HeadSpa">
+  <meta name="twitter:description" content="Relaxing scalp treatment & premium beauty for Muslim women. 4.9★">
+  
+  <!-- Schema JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Chanteq Beauty House HeadSpa & Spa Muslimah",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "22A, Jalan Plumbum N7/N, Seksyen 7",
+      "addressLocality": "Shah Alam",
+      "addressRegion": "Selangor",
+      "postalCode": "40000",
+      "addressCountry": "MY"
+    },
+    "telephone": "+60133737388",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "1190"
+    },
+    "priceRange": "RM",
+    "openingHours": "Mo-Sa 10:00-20:00, Su 11:00-18:00"
+  }
+  </script>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f4ede4;
+      color: #222;
+    }
+    
+    h1, h2, h3, h4, h5, .logo, .hero-headline, .section-title {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+    }
+    
+    :root {
+      --primary: #1f4d3d;
+      --primary-dark: #14382c;
+      --gold: #d4af37;
+      --beige: #f4ede4;
+      --blush: #f7d9d0;
+      --charcoal: #222;
+    }
+    
+    /* Custom Styles */
+    .btn-primary-custom {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 12px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .btn-primary-custom:hover {
+      background: var(--gold);
+      color: var(--charcoal);
+      transform: translateY(-2px);
+    }
+    
+    .btn-outline-custom {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+      padding: 10px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+    
+    .btn-outline-custom:hover {
+      background: var(--primary);
+      color: white;
+    }
+    
+    /* Sticky Header */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 1030;
+      background: rgba(244, 237, 228, 0.98);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+    
+    .logo h1 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 0;
+    }
+    
+    .logo span {
+      font-size: 0.7rem;
+      color: var(--gold);
+      letter-spacing: 2px;
+    }
+    
+    .nav-link-custom {
+      color: var(--charcoal);
+      font-weight: 500;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    
+    .nav-link-custom:hover, .nav-link-custom.active {
+      color: var(--gold);
+    }
+    
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(135deg, #fffaf5 0%, #f4ede4 100%);
+      padding: 80px 0;
+    }
+    
+    .hero-headline {
+      font-size: clamp(2rem, 5vw, 3.8rem);
+      line-height: 1.2;
+      color: var(--primary);
+    }
+    
+    .stat-card {
+      background: white;
+      border-radius: 20px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+    
+    .stat-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    
+    .stat-icon {
+      font-size: 2rem;
+      color: var(--gold);
+    }
+    
+    /* Feature & Service Cards */
+    .feature-card, .service-card, .review-card, .contact-card {
+      background: white;
+      border-radius: 24px;
+      padding: 30px 20px;
+      text-align: center;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+      height: 100%;
+    }
+    
+    .feature-card:hover, .service-card:hover, .review-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    }
+    
+    .feature-icon, .service-icon {
+      font-size: 2.8rem;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    
+    .service-img {
+      background: linear-gradient(135deg, var(--blush) 0%, var(--beige) 100%);
+      border-radius: 20px;
+      padding: 30px;
+      margin-bottom: 20px;
+    }
+    
+    .stars {
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+    }
+    
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: var(--primary);
+      position: relative;
+      display: inline-block;
+    }
+    
+    .section-title:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: var(--gold);
+      margin: 15px auto 0;
+      border-radius: 3px;
+    }
+    
+    .section-padding {
+      padding: 80px 0;
+    }
+    
+    /* Contact Form */
+    .form-control, .form-select {
+      border-radius: 50px;
+      padding: 12px 20px;
+      border: 1px solid #e0d6cc;
+    }
+    
+    .form-control:focus, .form-select:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+    }
+    
+    .map-iframe {
+      border-radius: 20px;
+      width: 100%;
+      height: 250px;
+      border: none;
+    }
+    
+    /* Floating Buttons */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #25D366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      z-index: 1040;
+      transition: all 0.3s ease;
+    }
+    
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      background: #128C7E;
+      color: white;
+    }
+    
+    .mobile-call-btn {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      background: var(--primary);
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.6rem;
+      z-index: 1040;
+      transition: all 0.3s ease;
+    }
+    
+    @media (max-width: 768px) {
+      .mobile-call-btn {
+        display: flex;
+      }
+      .section-padding {
+        padding: 50px 0;
+      }
+      .hero-section {
+        padding: 50px 0;
+      }
+    }
+    
+    footer {
+      background: var(--primary);
+      color: #f4ede4;
+      padding: 50px 0 30px;
+    }
+    
+    .gold-text {
+      color: var(--gold);
+    }
+    
+    .navbar-toggler:focus {
+      box-shadow: none;
+    }
+    
+    .page {
+      display: none;
+    }
+    
+    .page.active-page {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Sticky Header -->
+<header class="sticky-header">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <div class="logo">
+        <h1>Chanteq Beauty House</h1>
+        <span>HeadSpa & Spa Muslimah</span>
+      </div>
+      
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <i class="fas fa-bars fa-2x" style="color: var(--primary);"></i>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center gap-3">
+          <li class="nav-item"><a class="nav-link nav-link-custom" data-page="home">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" data-page="about">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" data-page="services">Services</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" data-page="reviews">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" data-page="contact">Contact</a></li>
+          <li class="nav-item"><a href="tel:+60133737388" class="btn btn-primary-custom" style="padding: 8px 24px;"><i class="fas fa-calendar-check"></i> Book Now</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- HOME PAGE -->
+<div id="page-home" class="page active-page">
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <div class="hero-badge mb-3"><span class="badge bg-blush" style="background: var(--blush); color: var(--primary); padding: 8px 20px;"><i class="fas fa-spa me-2"></i>Premium Muslimah Wellness</span></div>
+          <h1 class="hero-headline">Luxury Muslimah HeadSpa & Beauty Experience in Shah Alam</h1>
+          <p class="lead mb-4" style="color: #444;">Premium scalp treatments, keratin care, head massage therapy, Muslimah privacy, and a relaxing spa atmosphere in Shah Alam, Selangor.</p>
+          <div class="d-flex flex-wrap gap-3 mb-5">
+            <a href="tel:+60133737388" class="btn btn-primary-custom"><i class="fas fa-phone-alt"></i> Call Now</a>
+            <a href="#" class="btn btn-outline-custom" data-page="contact"><i class="fas fa-map-marker-alt"></i> View Location</a>
+          </div>
+          <div class="row g-3">
+            <div class="col-6 col-md-3"><div class="stat-card"><i class="fas fa-star stat-icon d-block mb-2"></i><h3 class="mb-0">4.9 ★</h3><small>Rating</small></div></div>
+            <div class="col-6 col-md-3"><div class="stat-card"><i class="fas fa-smile stat-icon d-block mb-2"></i><h3 class="mb-0">1,190+</h3><small>Happy Clients</small></div></div>
+            <div class="col-6 col-md-3"><div class="stat-card"><i class="fas fa-veil stat-icon d-block mb-2"></i><h3 class="mb-0">Muslimah</h3><small>Friendly</small></div></div>
+            <div class="col-6 col-md-3"><div class="stat-card"><i class="fas fa-hand-sparkles stat-icon d-block mb-2"></i><h3 class="mb-0">Expert</h3><small>Therapists</small></div></div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="rounded-4 shadow-lg overflow-hidden" style="background: linear-gradient(135deg, var(--primary) 0%, #3a6b58 100%); padding: 20px;">
+            <img src="https://placehold.co/600x500/1f4d3d/f4ede4?text=Luxury+HeadSpa" alt="Luxury HeadSpa" class="img-fluid rounded-4" style="width: 100%;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="text-muted">Experience the finest Muslimah-friendly wellness center in Shah Alam</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><i class="fas fa-user-lock feature-icon"></i><h3>Muslimah Privacy & Comfort</h3><p class="text-muted">Fully private, female-only environment with serene spaces.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><i class="fas fa-spa feature-icon"></i><h3>Professional HeadSpa Specialists</h3><p class="text-muted">Certified therapists with advanced scalp expertise.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><i class="fas fa-leaf feature-icon"></i><h3>Premium Scalp Treatment</h3><p class="text-muted">Deep cleansing, cooling therapy & natural ingredients.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><i class="fas fa-hand-holding-heart feature-icon"></i><h3>Relaxing Head Massage</h3><p class="text-muted">Stress-relieving techniques that restore balance.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><i class="fas fa-smile-wink feature-icon"></i><h3>Friendly & Polite Staff</h3><p class="text-muted">Warm, attentive service from heart.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><i class="fas fa-parking feature-icon"></i><h3>Convenient Parking</h3><p class="text-muted">Easy parking access near Seksyen 7.</p></div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ABOUT PAGE -->
+<div id="page-about" class="page">
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Our Story</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="contact-card" style="text-align: left;">
+            <h3 class="mb-4" style="color: var(--primary);">Chanteq Beauty House HeadSpa & Spa Muslimah</h3>
+            <p class="lead">A trusted Muslimah beauty and wellness sanctuary dedicated to helping women feel confident, relaxed, and cared for through premium treatments in a private, comfortable environment.</p>
+            <hr class="my-4" style="border-color: var(--gold);">
+            <h4><i class="fas fa-bullseye gold-text me-2"></i> Our Mission</h4>
+            <p>To empower women with confidence and relaxation through exceptional head spa, keratin treatments, and holistic beauty care in a modest, comfortable space that respects Muslimah values.</p>
+            <h4 class="mt-4"><i class="fas fa-heart gold-text me-2"></i> Our Values</h4>
+            <p>Privacy, Professionalism, Premium Quality, Muslimah-centric, Warm Hospitality.</p>
+            <h4 class="mt-4"><i class="fas fa-female gold-text me-2"></i> Muslimah-Friendly Experience</h4>
+            <p>Female-only therapists, private treatment rooms, and a welcoming ambiance where every Muslimah feels at ease and respected.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- SERVICES PAGE -->
+<div id="page-services" class="page">
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Signature Treatments</h2>
+        <p class="text-muted">Discover our premium range of Muslimah-friendly spa services</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3"><div class="service-card"><div class="service-img"><i class="fas fa-water fa-3x" style="color: var(--primary);"></i></div><h3>HeadSpa & Scalp Treatment</h3><p class="text-muted">Deep scalp cleansing, cooling therapy, hair nourishment, stress relief.</p><a href="tel:+60133737388" class="btn btn-primary-custom btn-sm mt-2 w-100">Book Now</a></div></div>
+        <div class="col-md-6 col-lg-3"><div class="service-card"><div class="service-img"><i class="fas fa-feather-alt fa-3x" style="color: var(--primary);"></i></div><h3>Keratin Hair Treatment</h3><p class="text-muted">Hair repair, smooth texture, shine enhancement, frizz control.</p><a href="tel:+60133737388" class="btn btn-primary-custom btn-sm mt-2 w-100">Book Now</a></div></div>
+        <div class="col-md-6 col-lg-3"><div class="service-card"><div class="service-img"><i class="fas fa-hand-holding-heart fa-3x" style="color: var(--primary);"></i></div><h3>Head Massage Therapy</h3><p class="text-muted">Relaxation treatment, stress relief, wellness care.</p><a href="tel:+60133737388" class="btn btn-primary-custom btn-sm mt-2 w-100">Book Now</a></div></div>
+        <div class="col-md-6 col-lg-3"><div class="service-card"><div class="service-img"><i class="fas fa-female fa-3x" style="color: var(--primary);"></i></div><h3>Muslimah Beauty Salon</h3><p class="text-muted">Private environment, comfortable setting, female-friendly service.</p><a href="tel:+60133737388" class="btn btn-primary-custom btn-sm mt-2 w-100">Book Now</a></div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- REVIEWS PAGE -->
+<div id="page-reviews" class="page">
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Client Love</h2>
+        <p class="text-muted">What our beautiful clients say about their experience</p>
+      </div>
+      <div class="text-center mb-5">
+        <div class="display-1 fw-bold" style="color: var(--gold);">4.9 ★</div>
+        <p class="h4">1,190+ Happy Reviews</p>
+        <a href="https://www.facebook.com/ChanteqBeautyHouse" target="_blank" class="btn btn-primary-custom mt-3"><i class="fab fa-google me-2"></i> View Google Reviews</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3"><div class="review-card"><div class="stars">★★★★★</div><p class="fst-italic">"Amazing scalp treatment! The cooling sensation was so soothing, staff very friendly. Easy parking, will come again!"</p><h5 class="mb-0 mt-3">- Aisyah R.</h5></div></div>
+        <div class="col-md-6 col-lg-3"><div class="review-card"><div class="stars">★★★★★</div><p class="fst-italic">"Best Muslimah spa in Shah Alam. Professional and relaxing head massage. My hair feels healthier after keratin treatment."</p><h5 class="mb-0 mt-3">- Farah D.</h5></div></div>
+        <div class="col-md-6 col-lg-3"><div class="review-card"><div class="stars">★★★★★</div><p class="fst-italic">"Walk-in friendly, accommodating schedule. The ambiance is calm and private. Highly recommend Chanteq!"</p><h5 class="mb-0 mt-3">- Nadia Z.</h5></div></div>
+        <div class="col-md-6 col-lg-3"><div class="review-card"><div class="stars">★★★★★</div><p class="fst-italic">"4.9 stars truly deserved. The head spa experience was luxurious. Therapists are kind and skillful."</p><h5 class="mb-0 mt-3">- Hani S.</h5></div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- CONTACT & BOOKING PAGE -->
+<div id="page-contact" class="page">
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Contact & Booking</h2>
+        <p class="text-muted">Reserve your luxury spa experience today</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="contact-card" style="text-align: left;">
+            <h3><i class="fas fa-map-pin gold-text me-2"></i> Visit Us</h3>
+            <p class="mb-3">22A, Jalan Plumbum N7/N, Seksyen 7,<br/>40000 Shah Alam, Selangor, Malaysia</p>
+            <h4><i class="fas fa-phone-alt gold-text me-2"></i> Call Us</h4>
+            <p class="h4 mb-3">+60 13-373 7388</p>
+            <div class="d-flex gap-3 flex-wrap mb-4">
+              <a href="tel:+60133737388" class="btn btn-primary-custom"><i class="fas fa-phone"></i> Call Now</a>
+              <a href="https://wa.me/60133737388" target="_blank" class="btn btn-outline-custom"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+              <a href="https://www.facebook.com/ChanteqBeautyHouse" target="_blank" class="btn btn-outline-custom"><i class="fab fa-facebook"></i> Facebook</a>
+            </div>
+            <iframe class="map-iframe" src="https://maps.google.com/maps?q=22A%2C%20Jalan%20Plumbum%20N7%2FN%2C%20Seksyen%207%2C%2040000%20Shah%20Alam%2C%20Selangor%2C%20Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed" allowFullScreen></iframe>
+            <a href="https://maps.google.com/?q=22A+Jalan+Plumbum+N7%2FN+Shah+Alam" target="_blank" class="btn btn-primary-custom w-100 mt-3"><i class="fas fa-directions"></i> Get Directions</a>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="contact-card" style="text-align: left;">
+            <h3 class="mb-4">Request Appointment</h3>
+            <form id="bookingForm">
+              <div class="mb-3"><input type="text" class="form-control" id="name" placeholder="Full Name" required></div>
+              <div class="mb-3"><input type="tel" class="form-control" id="phone" placeholder="Phone Number" required></div>
+              <div class="mb-3"><select class="form-select" id="treatment"><option>HeadSpa & Scalp Treatment</option><option>Keratin Hair Treatment</option><option>Head Massage Therapy</option><option>Muslimah Beauty Salon</option></select></div>
+              <div class="row g-3 mb-3"><div class="col-md-6"><input type="date" class="form-control" id="date" required></div><div class="col-md-6"><input type="time" class="form-control" id="time"></div></div>
+              <div class="mb-4"><textarea class="form-control" rows="3" placeholder="Special requests / Message"></textarea></div>
+              <button type="submit" class="btn btn-primary-custom w-100"><i class="fas fa-check-circle"></i> Submit Booking</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="container text-center">
+    <div class="social-links mb-4">
+      <a href="https://www.facebook.com/ChanteqBeautyHouse" target="_blank" class="text-white mx-2" style="font-size: 1.5rem;"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://wa.me/60133737388" target="_blank" class="text-white mx-2" style="font-size: 1.5rem;"><i class="fab fa-whatsapp"></i></a>
+      <a href="#" class="text-white mx-2" style="font-size: 1.5rem;"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p>© 2025 Chanteq Beauty House HeadSpa & Spa Muslimah — Premium Muslimah Wellness in Shah Alam</p>
+    <p class="small"><i class="fas fa-map-marker-alt me-1"></i> 22A, Jalan Plumbum N7/N, Seksyen 7, 40000 Shah Alam, Selangor</p>
+  </div>
+</footer>
+
+<!-- Floating Buttons -->
+<a href="tel:+60133737388" class="mobile-call-btn"><i class="fas fa-phone-alt"></i></a>
+<a href="https://wa.me/60133737388" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Page Routing
+  const pages = {
+    home: document.getElementById('page-home'),
+    about: document.getElementById('page-about'),
+    services: document.getElementById('page-services'),
+    reviews: document.getElementById('page-reviews'),
+    contact: document.getElementById('page-contact')
+  };
+  
+  function showPage(pageId) {
+    Object.keys(pages).forEach(key => {
+      pages[key].classList.remove('active-page');
+    });
+    pages[pageId].classList.add('active-page');
+    
+    // Update active nav link
+    document.querySelectorAll('.nav-link-custom').forEach(link => {
+      if(link.getAttribute('data-page') === pageId) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    });
+    
+    // Update hash
+    window.location.hash = pageId;
+  }
+  
+  // Handle navigation clicks
+  document.querySelectorAll('.nav-link-custom').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const pageId = link.getAttribute('data-page');
+      showPage(pageId);
+      // Close mobile menu if open
+      const navbarCollapse = document.getElementById('navbarNav');
+      if (navbarCollapse.classList.contains('show')) {
+        new bootstrap.Collapse(navbarCollapse).hide();
+      }
+    });
+  });
+  
+  // Handle View Location button
+  document.querySelectorAll('[data-page="contact"]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      showPage('contact');
+    });
+  });
+  
+  // Handle initial page based on hash
+  function handleHashChange() {
+    const hash = window.location.hash.slice(1);
+    if (hash && pages[hash]) {
+      showPage(hash);
+    } else {
+      showPage('home');
+    }
+  }
+  
+  window.addEventListener('hashchange', handleHashChange);
+  handleHashChange();
+  
+  // Booking form submission
+  document.getElementById('bookingForm')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    alert(`✨ Thank you ${name}! We'll contact you shortly to confirm your booking. WhatsApp us for instant confirmation.`);
+    e.target.reset();
+  });
+</script>
+</body>
+</html>
